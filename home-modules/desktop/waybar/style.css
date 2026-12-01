@@ -98,6 +98,17 @@ tooltip.csd decoration {
 #battery.b80  { background-image: -gtk-icontheme("battery-080-symbolic"); }
 #battery.b90  { background-image: -gtk-icontheme("battery-090-symbolic"); }
 #battery.b100 { background-image: -gtk-icontheme("battery-100-symbolic"); }
+#battery.charging.b0   { background-image: -gtk-icontheme("battery-000-charging-symbolic"); }
+#battery.charging.b10  { background-image: -gtk-icontheme("battery-010-charging-symbolic"); }
+#battery.charging.b20  { background-image: -gtk-icontheme("battery-020-charging-symbolic"); }
+#battery.charging.b30  { background-image: -gtk-icontheme("battery-030-charging-symbolic"); }
+#battery.charging.b40  { background-image: -gtk-icontheme("battery-040-charging-symbolic"); }
+#battery.charging.b50  { background-image: -gtk-icontheme("battery-050-charging-symbolic"); }
+#battery.charging.b60  { background-image: -gtk-icontheme("battery-060-charging-symbolic"); }
+#battery.charging.b70  { background-image: -gtk-icontheme("battery-070-charging-symbolic"); }
+#battery.charging.b80  { background-image: -gtk-icontheme("battery-080-charging-symbolic"); }
+#battery.charging.b90  { background-image: -gtk-icontheme("battery-090-charging-symbolic"); }
+#battery.charging.b100 { background-image: -gtk-icontheme("battery-100-charging-symbolic"); }
 #battery.b0:not(.charging):not(.plugged),
 #battery.b10:not(.charging):not(.plugged),
 #battery.b20:not(.charging):not(.plugged) {
