@@ -100,6 +100,10 @@ programs.waybar.settings.mainBar = {
         { icon = "󰊖"; app-id = "ru.linux_gaming.PortProtonQt"; }
         { icon = "󰊖"; app-id = "steam_proton"; }
         { icon = "󰌆"; app-id = "AmneziaVPN"; }
+        { icon = "󰪶"; app-id = "org.gnome.Nautilus"; }
+        { app-id = "org.gnome.baobab"; icon = "󰙅"; }
+        { app-id = "org.gnome.Papers"; icon = ""; }
+        { app-id = "org.gnome.Loupe";  icon = ""; }
         # { icon = ""; app-id = ""; }
       ];
     };

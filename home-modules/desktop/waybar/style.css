@@ -140,13 +140,13 @@ tooltip.csd decoration {
   padding-left: 31px;
 }
 #cpu {
-  background-image: -gtk-icontheme("cpu-symbolic");
+  background-image: -gtk-icontheme("video-card-symbolic");
 }
 #temperature {
   background-image: -gtk-icontheme("sensors-temperature-symbolic");
 }
 #memory {
-  background-image: -gtk-icontheme("dev-memory-symbolic");
+  background-image: -gtk-icontheme("media-memory-symbolic");
 }
 
 

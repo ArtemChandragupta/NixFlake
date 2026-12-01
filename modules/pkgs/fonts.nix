@@ -6,6 +6,7 @@ fonts.packages = with pkgs; [
 
   stix-two # Best font for scientific documents
   cormorant # Impressive font
+  ibm-plex
 
   iosevka  # Only for clock on nix output manager
 

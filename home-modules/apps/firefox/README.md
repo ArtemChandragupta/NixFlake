@@ -1,7 +1,7 @@
 Sideberry does not support declarative configuration, so extra steps are needed:
 
 1) In `Tabs` page:
-    - Pinned tabs position to _globally - top_
+    - Pinned tabs position to _globally - top_ (starting with 5.7.0 by default)
 
 2) In `Styles editor` page set:
     - Border radius to _7px_;
