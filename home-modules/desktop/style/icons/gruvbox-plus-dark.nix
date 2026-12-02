@@ -8,8 +8,8 @@ stdenvNoCC.mkDerivation {
   src = fetchFromGitHub {
     owner = "SylEleuth";
     repo  = "gruvbox-plus-icon-pack";
-    rev   = "b77981209ab947767ba5a282bb76385ddc2bac90";
-    hash  = "sha256-R2+MNFarK3rOJM3dfWyAwPYj7d7iabIIpfBZHfnfWro=";
+    rev   = "7741e18701fdf9221a24edf85730c8064bf72806";
+    hash  = "sha256-ehMTVfV8JP27p6N+KXqm523NqmHt2EihlQXaCgLWCpg=";
   };
 
   dontBuild = true;

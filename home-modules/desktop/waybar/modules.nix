@@ -92,12 +92,18 @@ programs.waybar.settings.mainBar = {
         { icon = "󰈹"; app-id = "firefox"; }
         { icon = ""; app-id = "kitty"; }
         { icon = "󰃽"; app-id = "mpv"; }
+        { icon = "󰃣"; app-id = "gimp"; }
+        { icon = "󱛟"; app-id = "gnome-disks"; }
         { icon = "󰊖"; app-id = "steam_proton"; }
         { icon = "󰌆"; app-id = "AmneziaVPN"; }
         { icon = "󱗿"; app-id = "localsend_app"; }
+        { icon = "󰚴"; app-id = "dosbox-staging"; }
         { icon = ""; app-id = "de.haeckerfelix.Fragments"; }
+        { icon = "󰴸"; app-id = "com.saivert.pwvucontrol"; }
+        { icon = "󰟥"; app-id = "io.github.dp0sk.Crosspipe"; }
         { icon = "󰊖"; app-id = "ru.linux_gaming.PortProtonQt"; }
         { icon = ""; app-id = "org.pwmt.zathura"; }
+        { icon = "󰍳"; app-id = "org.prismlauncher.PrismLauncher"; }
         { icon = ""; app-id = "org.telegram.desktop"; }
         { icon = ""; app-id = "org.inkscape.Inkscape"; }
 
