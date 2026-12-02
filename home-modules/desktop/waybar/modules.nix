@@ -24,10 +24,10 @@ programs.waybar.settings.mainBar = {
     icons = {
       PortProtonQt = "portproton_tray";
     };
-    order = {
-      Network = 1;
-      blueman = 2;
-      TelegramDesktop = 3;
+    orders = {
+      nm-applet = -3;
+      blueman = -2;
+      TelegramDesktop = -1;
     };
   };
 
@@ -87,23 +87,31 @@ programs.waybar.settings.mainBar = {
     options = {
       mode = "graphical";
       rules = [
+        { icon = "󰇥"; title = "Yazi:.*"; }
+
         { icon = "󰈹"; app-id = "firefox"; }
         { icon = ""; app-id = "kitty"; }
         { icon = "󰃽"; app-id = "mpv"; }
+        { icon = "󰊖"; app-id = "steam_proton"; }
+        { icon = "󰌆"; app-id = "AmneziaVPN"; }
+        { icon = "󱗿"; app-id = "localsend_app"; }
+        { icon = ""; app-id = "de.haeckerfelix.Fragments"; }
+        { icon = "󰊖"; app-id = "ru.linux_gaming.PortProtonQt"; }
         { icon = ""; app-id = "org.pwmt.zathura"; }
-        { icon = "󰇥"; title = "yazi:.*"; }
         { icon = ""; app-id = "org.telegram.desktop"; }
+        { icon = ""; app-id = "org.inkscape.Inkscape"; }
+
+        { icon = "󰪶"; app-id = "org.gnome.Nautilus"; }
+        { icon = ""; app-id = "org.gnome.design.IconLibrary"; }
+        { icon = "󰙅"; app-id = "org.gnome.baobab"; }
+        { icon = ""; app-id = "org.gnome.Papers"; }
+        { icon = ""; app-id = "org.gnome.Loupe"; }
+
         { icon = ""; app-id = "libreoffice-writer"; }
         { icon = ""; app-id = "libreoffice-calc"; }
         { icon = ""; app-id = "libreoffice-startcenter"; }
         { icon = "󰈧"; app-id = "libreoffice-impress"; }
-        { icon = "󰊖"; app-id = "ru.linux_gaming.PortProtonQt"; }
-        { icon = "󰊖"; app-id = "steam_proton"; }
-        { icon = "󰌆"; app-id = "AmneziaVPN"; }
-        { icon = "󰪶"; app-id = "org.gnome.Nautilus"; }
-        { app-id = "org.gnome.baobab"; icon = "󰙅"; }
-        { app-id = "org.gnome.Papers"; icon = ""; }
-        { app-id = "org.gnome.Loupe";  icon = ""; }
+
         # { icon = ""; app-id = ""; }
       ];
     };
