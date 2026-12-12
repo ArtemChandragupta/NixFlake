@@ -13,6 +13,10 @@ services.clipse = {
   enable = true;
   settings = {
     imageDisplay.type = "kitty";
+    keyBindings = {
+      preview = "tab";
+      togglePinned = "space";
+    };
   };
   theme = {
     DimmedDesc         = "#928374";

@@ -7,9 +7,9 @@ stdenvNoCC.mkDerivation {
 
   src = fetchFromGitHub {
     owner = "SylEleuth";
-    repo  = "gruvbox-plus-icon-pack";
-    rev   = "b6d39db7202a129537d4993baa12bcc318de6cc2";
-    hash  = "sha256-ApxK42Tw1PaWb9+v/Q1u5rzxbAg55V/riw8pfteTORA=";
+    repo = "gruvbox-plus-icon-pack";
+    rev = "3676f1f01479301a0aa424624b1ea62798fcf235";
+    hash = "sha256-sbo/gyJquUZZ5SEElpnvdIFOHybjpiI/4qEqPiMUfnU=";
   };
 
   dontBuild = true;
