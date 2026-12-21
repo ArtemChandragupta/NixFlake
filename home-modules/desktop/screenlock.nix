@@ -3,10 +3,37 @@
 services.hypridle.enable = if var.host == "ThinkBook13s" then true else false;
 programs.hyprlock.enable = true;
 
+home.packages = [
+  (pkgs.writeShellScriptBin "lock-and-suspend" ''
+    set -eu
+
+    session_id="$XDG_SESSION_ID"
+    if [ -z "$session_id" ]; then
+      session_id="$(loginctl show-user "$(id -un)" -p Display --value)"
+    fi
+
+    if ! pidof hyprlock >/dev/null 2>&1; then
+      hyprlock >/dev/null 2>&1 &
+    fi
+
+    i=0
+    while [ "$(loginctl show-session "$session_id" -p LockedHint --value 2>/dev/null || true)" != "yes" ]; do
+      i=$((i + 1))
+      if [ "$i" -ge 50 ]; then
+        echo "lock-and-suspend: hyprlock did not lock within 5s" >&2
+        exit 1
+      fi
+      sleep 0.1
+    done
+
+    systemctl suspend
+  '')
+];
+
 services.hypridle.settings = {
   general = {
+    lock_cmd = "pidof hyprlock || hyprlock";
     before_sleep_cmd = "pidof hyprlock || hyprlock";
-    after_sleep_cmd = ''hyprctl dispatch 'hl.dsp.dpms({ action = "enable" })' '';
   };
 
   listener = [
@@ -21,7 +48,7 @@ services.hypridle.settings = {
     }
     {
       timeout = 1800;
-      on-timeout = "systemctl suspend";
+      on-timeout = "lock-and-suspend";
     }
   ];
 };
@@ -29,6 +56,8 @@ services.hypridle.settings = {
 programs.hyprlock.settings = {
   general = {
     hide_cursor = true;
+    immediate_render = false;
+    disable_screencopy = true;
   };
 
   background = [{

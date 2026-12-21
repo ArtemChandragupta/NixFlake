@@ -19,7 +19,17 @@ home.packages = with pkgs; [
   refine             # GTK settings - remove buttons
   icon-library
 
-  hyprpicker
+  # hyprpicker 0.4.8 requires ext-image-copy-capture-v1 (added in niri master
+  # after 26.04). 0.4.7 still supports zwlr-screencopy used by niri 26.04.
+  (pkgs.hyprpicker.overrideAttrs (old: {
+    version = "0.4.7";
+    src = pkgs.fetchFromGitHub {
+      owner = "hyprwm";
+      repo = "hyprpicker";
+      tag = "v0.4.7";
+      hash = "sha256-ABumeksE8Bvtdb6g4vJ2jA9BLlYHnXU86VAuKJhBPoY=";
+    };
+  }))
   opencode
 
   fragments

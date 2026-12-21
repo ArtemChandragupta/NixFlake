@@ -16,6 +16,7 @@ programs.zoxide.enable = true;
 programs.yazi = {
   enable = true;
   enableNushellIntegration = false; # using custom wrapper
+  shellWrapperName = "yy";
 
   settings.mgr.linemode = "mtime";
 };

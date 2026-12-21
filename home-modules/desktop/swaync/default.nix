@@ -18,9 +18,9 @@ services.swaync = {
     ];
     widget-config = {
       buttons-grid.actions = [
-        { label = " "; command = "systemctl poweroff"; }
-        { label = " "; command = "systemctl reboot";   }
-        { label = " "; command = "hyprlock";           }
+        { label = " "; command = "systemctl poweroff";    }
+        { label = " "; command = "systemctl reboot";      }
+        { label = " "; command = "loginctl lock-session"; }
       ];
       dnd = {
         text = "Do not disturb";
