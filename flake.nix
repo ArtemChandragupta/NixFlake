@@ -18,10 +18,7 @@ in
         };
         # inherit pkgs-small;
       };
-      modules = [
-        ./configuration.nix
-        inputs.home-manager.nixosModules.default
-      ];
+      modules = [ ./configuration.nix ];
     };
 
     homePC = inputs.nixpkgs.lib.nixosSystem {
@@ -35,10 +32,7 @@ in
         };
         # inherit pkgs-small;
       };
-      modules = [
-        ./configuration.nix
-        inputs.home-manager.nixosModules.default
-      ];
+      modules = [ ./configuration.nix ];
     };
   };
 };
@@ -51,6 +45,10 @@ inputs = {
     url = "github:nix-community/home-manager";
     inputs.nixpkgs.follows = "nixpkgs";
   };
+  stylix = {
+    url = "github:nix-community/stylix";
+    inputs.nixpkgs.follows = "nixpkgs";
+  };
 
   firefox-addons = {
     url = "gitlab:rycee/nur-expressions?dir=pkgs/firefox-addons";
@@ -58,11 +56,6 @@ inputs = {
   };
   piri = {
     url = "github:Asthestarsfalll/piri";
-    inputs.nixpkgs.follows = "nixpkgs";
-  };
-
-  stylix = {
-    url = "github:danth/stylix";
     inputs.nixpkgs.follows = "nixpkgs";
   };
 };

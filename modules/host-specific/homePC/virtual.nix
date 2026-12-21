@@ -10,8 +10,6 @@ virtualisation = {
 environment.systemPackages = with pkgs; [
   spice
   spice-gtk
-  spice-protocol
-  win-spice
 ];
 
 services.spice-vdagentd.enable = true;

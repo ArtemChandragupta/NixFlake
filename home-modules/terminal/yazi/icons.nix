@@ -67,7 +67,7 @@ programs.yazi.theme.icon.globs = [
       { url = "*rules.nix";     text = ""; fg = "#7ebae4"; }
       { url = "*screenlock.nix";text = "󰷛"; fg = "#7ebae4"; }
       { url = "*settings.nix";  text = ""; fg = "#7ebae4"; }
-      { url = "*sсreenshots.nix";text = ""; fg = "#7ebae4"; }
+      { url = "*screenshots.nix";text = ""; fg = "#7ebae4"; }
 
     { url = "*style/";        text = "󰃣"; }
       { url = "*icons/";        text = ""; }
@@ -121,7 +121,6 @@ programs.yazi.theme.icon.globs = [
       { url = "*direnv.nix";    text = "󰇐"; fg = "#7ebae4"; }
       { url = "*fastfetch.nix"; text = "󱡠"; fg = "#7ebae4"; }
       { url = "*kitty.nix";     text = "󰄛"; fg = "#7ebae4"; }
-      { url = "*numbat.nix";    text = "󰇃"; fg = "#7ebae4"; }
       { url = "*starship.nix";  text = "󱓞"; fg = "#7ebae4"; }
 
   { url = "*modules/";      text = "󱁿"; }

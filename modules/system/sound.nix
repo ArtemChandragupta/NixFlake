@@ -9,7 +9,6 @@ environment.systemPackages = with pkgs; [
 security.rtkit.enable = true;
 
 services.pulseaudio.enable = false;
-services.mpd.enable = true;
 services.pipewire = {
   enable = true;
   alsa.enable = true;

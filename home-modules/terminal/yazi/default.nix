@@ -1,7 +1,6 @@
 { pkgs, ... }:{
 
 imports = [
-  # ./noicons.nix
   ./icons.nix
   ./keymap.nix
   ./opener.nix

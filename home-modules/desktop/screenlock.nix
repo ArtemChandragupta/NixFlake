@@ -3,6 +3,7 @@
 services.hypridle.enable = if var.host == "ThinkBook13s" then true else false;
 programs.hyprlock.enable = true;
 
+# to prevent suspending before locking
 home.packages = [
   (pkgs.writeShellScriptBin "lock-and-suspend" ''
     set -eu
